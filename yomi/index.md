@@ -38,10 +38,6 @@ faq:
     a: No. YOMI is being built exclusively for iPhone and iPad.
 ---
 
-<div class="callout"><p><strong>Coming soon — not yet on the App Store.</strong>
-YOMI is currently in active development and is not yet available for download.
-These pages are published ahead of the iOS release.</p></div>
-
 <p class="lead">Reading (<em>yomi</em>) is the heart of Go — yet most tsumego
 apps turn it into move-by-move guessing on isolated textbook shapes. YOMI takes
 decisive tactical fights straight out of real 19×19 professional games, shows

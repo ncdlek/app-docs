@@ -419,7 +419,8 @@ th { font-weight: 650; background: var(--surface-elevated); font-size: 14px; let
 /* Screenshot strip */
 .shots {
   display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory;
-  padding: 10px 2px 20px; margin: 10px -22px 0; padding-left: 22px; padding-right: 22px;
+  scroll-padding-inline: 22px;
+  padding: 10px 22px 20px; margin: 10px -22px 0;
 }
 .shots figure { margin: 0; flex: 0 0 226px; scroll-snap-align: start; }
 .shots img {
