@@ -7,6 +7,7 @@
   <h2 id="facts-title">At a glance</h2>
   <p class="summary">{{ app.summary }}</p>
   <dl>
+    {%- if app.status_label %}<dt>Status</dt><dd>{{ app.status_label }}</dd>{% endif %}
     <dt>Price</dt><dd>{{ app.price_label }}</dd>
     <dt>Devices</dt><dd>{{ app.platforms }}, {{ app.min_os }}</dd>
     <dt>Age rating</dt><dd>{{ app.age_rating }}</dd>

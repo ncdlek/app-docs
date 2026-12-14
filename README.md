@@ -35,5 +35,6 @@ Every app has the same four pages, and App Store Connect links to them, so
 
 - **Capture GO** — learn Go through the capture game. [Overview](https://ncdlek.github.io/app-docs/capturego/)
 - **Game Clock Pro** — a byo-yomi, Fischer and Bronstein game clock. [Overview](https://ncdlek.github.io/app-docs/gameclockpro/)
+- **YOMI** — contemporary Go reading and tsumego from real pro games *(coming soon)*. [Overview](https://ncdlek.github.io/app-docs/yomi/)
 
 Contact: engin@yazilan.org

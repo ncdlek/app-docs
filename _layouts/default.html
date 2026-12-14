@@ -18,7 +18,9 @@
   <meta property="og:url" content="{{ canonical }}">
   {%- if app %}
   <meta property="og:image" content="{{ app.icon | absolute_url }}">
+  {%- if app.app_store_id %}
   <meta name="apple-itunes-app" content="app-id={{ app.app_store_id }}">
+  {%- endif %}
   <link rel="icon" href="{{ app.icon | relative_url }}">
   {%- endif %}
   <meta name="twitter:card" content="summary">
@@ -55,7 +57,11 @@
         <h1>{{ app.name }}</h1>
         <p class="tagline">{{ app.tagline }}</p>
         <p class="hero-meta">{{ app.price_label }} · {{ app.platforms }} · {{ app.min_os }}</p>
+        {%- if app.app_store_url %}
         <a class="store-button" href="{{ app.app_store_url }}">Download on the App Store</a>
+        {%- else %}
+        <span class="store-badge">{{ app.status_label | default: "Coming soon — not yet on the App Store" }}</span>
+        {%- endif %}
       </div>
     </section>
     {%- elsif page.heading %}

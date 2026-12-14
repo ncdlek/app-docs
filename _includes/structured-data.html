@@ -20,6 +20,7 @@
   "contentRating": {{ app.age_rating | jsonify }},
   "inLanguage": {{ app.in_language | jsonify }},
   "featureList": {{ app.features | jsonify }},
+  {%- if app.app_store_url %}
   "installUrl": {{ app.app_store_url | jsonify }},
   "sameAs": [{{ app.app_store_url | jsonify }}],
   "offers": {
@@ -28,6 +29,7 @@
     "priceCurrency": "USD",
     "url": {{ app.app_store_url | jsonify }}
   },
+  {%- endif %}
   "author": {
     "@type": "Person",
     "name": {{ site.author.name | jsonify }},

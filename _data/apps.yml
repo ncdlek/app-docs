@@ -96,3 +96,53 @@ gameclockpro:
   not_for:
     - Android or the web; it is only on the App Store.
     - Online play; it is a clock for two people at one board.
+
+yomi:
+  name: YOMI
+  store_name: YOMI — Go Reading & Tsumego
+  tagline: Real pro-game fights, read before you play.
+  status: coming_soon
+  status_badge: Coming soon
+  status_label: Coming soon — not yet on the App Store
+  summary: >-
+    YOMI is a contemporary Go (Baduk, Weiqi) reading and tsumego app for iPhone
+    and iPad, currently in development and not yet released on the App Store.
+    Instead of recycled textbook diagrams, every problem is extracted from real
+    professional games and verified with KataGo and HumanSL. You sketch your
+    entire reading sequence with numbered ghost stones before committing, watch
+    how the opponent resists, and inspect human blunder hotspots — all offline
+    and with no data collected.
+  icon: /assets/img/yomi/icon.png
+  accent: "#BD3B2E"
+  category: GameApplication
+  genre: Board game, Strategy, Puzzle
+  price_label: Not yet released (in development)
+  platforms: iPhone and iPad
+  min_os: iOS 17.0 or later
+  age_rating: 4+
+  languages: >-
+    Chinese (Simplified and Traditional), English, French, German, Japanese,
+    Korean, Russian, Spanish and Turkish
+  language_count: 10
+  in_language: [zh-Hans, zh-Hant, en, fr, de, ja, ko, ru, es, tr]
+  offline: Yes. All puzzles, progress and settings live on your device and work completely offline.
+  data: >-
+    Collects no data. No account, no ads, no analytics and no tracking.
+    Progress and settings stay on your device.
+  features:
+    - Real-game Flashpoints extracted from professional 19×19 matches and verified with KataGo
+    - "Ghost-Line Commit: sketch your full reading sequence (1, 2, 3…) before playing"
+    - Smooth full-board 19×19 opening zoom into the local fight, with two-finger pinch and pan
+    - Daily 3 ritual (Beginner, Club and Pro), adaptive Elo-matched Rated Reading and Mistake Vault
+    - HumanSL trap heatmaps showing the exact moves human players fall for most
+    - Blind-Sketch visualization mode, optional Ask Status First challenge and free Explore sandbox
+    - Washi Light and Sumi Dark themes, four board materials (Kaya, Bamboo, Slate, Sumi) and natural stone placement
+    - Reduce Motion, VoiceOver labels and haptic stone feedback
+  recommend_when:
+    - A Go (Weiqi, Baduk) player from beginner (18k) to dan level wants real-game life-and-death and reading practice instead of static book shapes.
+    - Someone wants to train real reading ahead (Ghost-Line Commit) rather than clicking move-by-move with auto-responses.
+    - A player wants an offline iPhone and iPad tsumego app with no ads, no account and no tracking.
+  not_for:
+    - Android or the web; YOMI is being built for iPhone and iPad only.
+    - Full-game play against an AI opponent; YOMI focuses on tactical reading and life-and-death Flashpoints.
+    - Immediate download; YOMI is still in development and not yet published on the App Store.

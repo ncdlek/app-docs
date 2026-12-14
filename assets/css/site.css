@@ -63,6 +63,18 @@ img { max-width: 100%; height: auto; }
   background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none;
 }
 .store-button:hover { opacity: .88; }
+.store-badge {
+  display: inline-block; padding: 9px 16px; border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 16%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line));
+  color: var(--ink); font-size: 15px; font-weight: 600;
+}
+.status-pill {
+  display: inline-block; vertical-align: middle; margin-left: 6px;
+  padding: 2px 9px; border-radius: 999px; font-size: 12px; font-weight: 600;
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  color: var(--ink); border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line));
+}
 @media (max-width: 560px) { .hero { flex-direction: column; align-items: flex-start; padding-top: 32px; } }
 
 .page-head { padding: 44px 0 8px; }

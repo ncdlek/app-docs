@@ -11,7 +11,7 @@ sitemap: false
 
 {{ app.summary | strip_newlines }}
 
-- App Store: {{ app.app_store_url }}
+{% if app.app_store_url %}- App Store: {{ app.app_store_url }}{% else %}- Status: {{ app.status_label | default: "Not yet released on the App Store" }}{% endif %}
 - Price: {{ app.price_label }}
 - Devices: {{ app.platforms }}, {{ app.min_os }}
 - Age rating: {{ app.age_rating }}
