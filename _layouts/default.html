@@ -29,6 +29,25 @@
   {% include structured-data.html app=app canonical=canonical description=page_desc %}
 </head>
 <body class="kind-{{ page.kind | default: 'site' }}"{% if app %} style="--accent: {{ app.accent }}"{% endif %}>
+  <svg class="washi-art" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <!-- Subtle Zen water ripples (Hamon) -->
+    <g fill="none" stroke="var(--ripple-stroke)" stroke-width="1.2">
+      <circle cx="1340" cy="80" r="90"/>
+      <circle cx="1340" cy="80" r="160"/>
+      <circle cx="1340" cy="80" r="230"/>
+      <circle cx="1340" cy="80" r="300"/>
+      <circle cx="100" cy="820" r="110"/>
+      <circle cx="100" cy="820" r="190"/>
+      <circle cx="100" cy="820" r="270"/>
+    </g>
+    <!-- Quiet drifting Ginkgo leaves -->
+    <g fill="var(--leaf-fill)">
+      <path transform="translate(1315 165) rotate(24) scale(1.1)" d="M0 16 C-8 6 -22 2 -22 -10 C-10 -24 -2 -18 0 -11 C2 -18 10 -24 22 -10 C22 2 8 6 0 16 Z"/>
+      <path transform="translate(1255 235) rotate(-18) scale(0.75)" d="M0 16 C-8 6 -22 2 -22 -10 C-10 -24 -2 -18 0 -11 C2 -18 10 -24 22 -10 C22 2 8 6 0 16 Z"/>
+      <path transform="translate(88 730) rotate(42) scale(0.95)" d="M0 16 C-8 6 -22 2 -22 -10 C-10 -24 -2 -18 0 -11 C2 -18 10 -24 22 -10 C22 2 8 6 0 16 Z"/>
+    </g>
+  </svg>
+
   <header class="topbar">
     <div class="wrap topbar-inner">
       {%- if app %}
@@ -44,7 +63,15 @@
         <a href="{{ app_home | append: 'termsofservice.html' | relative_url }}"{% if page.kind == 'terms' %} aria-current="page"{% endif %}>Terms</a>
       </nav>
       {%- else %}
-      <a class="brand" href="{{ '/' | relative_url }}"><span>{{ site.title }}</span></a>
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <span class="hanko hanko--sm" aria-hidden="true">碁</span>
+        <span>{{ site.title }}</span>
+      </a>
+      <nav class="tabs" aria-label="Apps">
+        {%- for entry in site.data.apps %}
+        <a href="{{ '/' | append: entry[0] | append: '/' | relative_url }}">{{ entry[1].name }}</a>
+        {%- endfor %}
+      </nav>
       {%- endif %}
     </div>
   </header>
@@ -90,14 +117,19 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <p>Questions, bugs or ideas: <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+      <div class="footer-brand">
+        <span class="hanko hanko--sm" aria-hidden="true">碁</span>
+        <div>
+          <p>Questions, bugs or ideas: <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+          <p class="small">© {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
+        </div>
+      </div>
       <p class="footer-apps">
         {%- for entry in site.data.apps %}
         <a href="{{ '/' | append: entry[0] | append: '/' | relative_url }}">{{ entry[1].name }}</a> ·
         {%- endfor %}
         <a href="{{ '/' | relative_url }}">All apps</a>
       </p>
-      <p class="small">© {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
     </div>
   </footer>
 </body>
